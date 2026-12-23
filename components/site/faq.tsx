@@ -15,7 +15,7 @@ const FAQS = [
   { q: 'Which areas do you cover?', a: `Jeedimetla is our primary service area. Families in nearby localities such as ${NEARBY_ENQUIRY_AREAS.join(', ')} can enquire; we confirm availability for each address before arranging a tutor.` },
   { q: 'How does the tutor-matching process work?', a: 'We first understand the student’s learning goals, subjects, board, schedule and location. We then share an appropriate tutor profile before classes begin.' },
   { q: 'Can I register as a home tutor in Jeedimetla?', a: 'Yes. Use the Join as Tutor form to share your qualifications, experience, subjects and preferred teaching areas. Our team contacts shortlisted tutors.' },
-  { q: 'How do I contact Narendar Home Tuitions?', a: `Call or WhatsApp us on ${PHONE_DISPLAY}, or use the parent enquiry form. Include a preferred callback time and the student’s tuition requirement.` },
+  { q: 'How do I contact Narendar Home Tuitions?', a: `WhatsApp us on ${PHONE_DISPLAY}, or use the parent enquiry form. Include your preferred timings and the student’s tuition requirement.` },
 ]
 
 function FaqItem({ q, a }: { q: string; a: string }) {

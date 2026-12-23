@@ -16,7 +16,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Contact our Jeedimetla team"
-        description="Tell us about your child’s learning needs and locality. Call, WhatsApp or send us a message to ask about tutor availability."
+        description="Tell us about your child’s learning needs and locality. WhatsApp us or send a message to ask about tutor availability."
         breadcrumbItems={[{ label: 'Contact Us' }]}
       />
       <MapSection />

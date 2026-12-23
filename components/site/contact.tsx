@@ -1,11 +1,11 @@
 'use client'
 
 import { useState, type FormEvent } from 'react'
-import { CheckCircle2, Mail, MapPin, MessageCircle, Phone, Send } from 'lucide-react'
+import { CheckCircle2, Mail, MapPin, MessageCircle, Send } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
-import { BUSINESS_NAME, LOCATION, MAP_LINK, PHONE_DISPLAY, PHONE_TEL, PRIMARY_AREA, WHATSAPP_URL, openWhatsApp } from './site-data'
+import { BUSINESS_NAME, LOCATION, MAP_LINK, PHONE_DISPLAY, PRIMARY_AREA, WHATSAPP_URL, openWhatsApp } from './site-data'
 
 export function Contact() {
   const [submitted, setSubmitted] = useState(false)
@@ -62,17 +62,6 @@ export function Contact() {
               <ul className="mt-7 flex flex-col gap-5">
                 <li className="flex items-start gap-4">
                   <span className="inline-flex size-11 items-center justify-center rounded-xl bg-brand-foreground/10 text-gold">
-                    <Phone className="size-5" />
-                  </span>
-                  <div>
-                    <p className="text-xs uppercase tracking-wide text-brand-foreground/70">Call us</p>
-                    <a href={PHONE_TEL} className="text-lg font-semibold hover:text-gold">
-                      {PHONE_DISPLAY}
-                    </a>
-                  </div>
-                </li>
-                <li className="flex items-start gap-4">
-                  <span className="inline-flex size-11 items-center justify-center rounded-xl bg-brand-foreground/10 text-gold">
                     <MessageCircle className="size-5" />
                   </span>
                   <div>
@@ -83,7 +72,7 @@ export function Contact() {
                       rel="noopener noreferrer"
                       className="text-lg font-semibold hover:text-gold"
                     >
-                      Chat with us
+                      {PHONE_DISPLAY}
                     </a>
                   </div>
                 </li>
@@ -103,16 +92,8 @@ export function Contact() {
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Button
-                  render={<a href={PHONE_TEL} />}
-                  className="h-12 flex-1 gap-2 rounded-full bg-gold text-base font-semibold text-gold-foreground hover:bg-gold/90"
-                >
-                  <Phone className="size-4" />
-                  Call Now
-                </Button>
-                <Button
                   render={<a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" />}
-                  variant="outline"
-                  className="h-12 flex-1 gap-2 rounded-full border-brand-foreground/30 bg-transparent text-base font-semibold text-brand-foreground hover:bg-brand-foreground/10 hover:text-brand-foreground"
+                  className="h-12 flex-1 gap-2 rounded-full bg-gold text-base font-semibold text-gold-foreground hover:bg-gold/90"
                 >
                   <MessageCircle className="size-4" />
                   WhatsApp
@@ -131,11 +112,7 @@ export function Contact() {
                   </span>
                   <h3 className="font-serif text-2xl font-semibold text-brand">Thank you!</h3>
                   <p className="max-w-sm text-sm text-muted-foreground">
-                    Please press send in WhatsApp to share your request. You can also call us directly at{' '}
-                    <a href={PHONE_TEL} className="font-semibold text-brand">
-                      {PHONE_DISPLAY}
-                    </a>
-                    .
+                    Please press send in WhatsApp to share your request with us.
                   </p>
                   <Button
                     onClick={() => setSubmitted(false)}
@@ -217,10 +194,6 @@ export function Contact() {
                       <p className="mt-1 text-muted-foreground">
                         <a href={blockedUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand underline">
                           Tap here to open WhatsApp
-                        </a>{' '}
-                        or call us on{' '}
-                        <a href={PHONE_TEL} className="font-semibold text-brand underline">
-                          {PHONE_DISPLAY}
                         </a>
                         .
                       </p>
